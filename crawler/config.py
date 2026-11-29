@@ -16,6 +16,9 @@ KEYWORDS = [
     "PG",
     "가맹점",
     "고객성공",
+    "TPM",
+    "Technical Program Manager",
+    "프로그램 매니저",
 ]
 
 # 사이트별 최대 페이지 수 (많을수록 오래 걸리고 사이트에 부담)
@@ -41,7 +44,8 @@ TIER2 = (
     r"서비스\s*운영|운영\s*매니저|결제\s*운영|정산|가맹점|제휴|솔루션\s*엔지니어|"
     r"솔루션\s*컨설턴트|기술\s*영업|프리\s*세일즈|pre-?sales|sales\s*engineer|"
     r"고객\s*성공|customer\s*success|\bCX\b|\bCS\b|고객\s*지원|\bQA\b|IT\s*운영|"
-    r"시스템\s*운영|서비스\s*기획|\bPM\b|\bPO\b|온보딩|implementation"
+    r"시스템\s*운영|서비스\s*기획|\bPM\b|\bPO\b|온보딩|implementation|"
+    r"\bTPM\b|technical\s*(program|project)\s*manager|프로그램\s*매니저|테크니컬\s*프로그램"
 )
 # 가산점: API 기반 서비스 도메인 (결제뿐 아니라 멤버십·대출·본인인증 등
 # "API 연동으로 돌아가는 서비스"를 기술지원하는 모든 경험과 직결)
