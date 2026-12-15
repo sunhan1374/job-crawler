@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 08:38",
+ "updated_at": "2026-12-15 08:36",
  "sources": {
   "wanted": {
    "ok": false,
@@ -8,23 +8,25 @@
    "kept": 0
   },
   "jobkorea": {
-   "ok": true,
-   "raw": 659,
-   "kept": 192
+   "ok": false,
+   "raw": 0,
+   "error": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Read timed out. (read timeout=20)",
+   "kept": 0
   },
   "saramin": {
-   "ok": true,
-   "raw": 2112,
-   "kept": 172
+   "ok": false,
+   "raw": 0,
+   "error": "('Connection aborted.', TimeoutError(60, 'Operation timed out'))",
+   "kept": 0
   },
   "remember": {
    "ok": true,
-   "raw": 688,
-   "kept": 106
+   "raw": 691,
+   "kept": 117
   }
  },
- "total": 570,
- "new_today": 33,
+ "total": 581,
+ "new_today": 19,
  "jobs": [
   {
    "key": "쿠팡|tamtechnicalaccountmanagerrocketpay",
@@ -57,6 +59,3352 @@
    "first_seen": "2026-12-14"
   },
   {
+   "key": "쿠팡|seniortechnicalprogrammanagerrocketpay",
+   "tier": "추천 직군",
+   "score": 70,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "Senior, Technical Program Manager (Rocket Pay)",
+   "url": "https://career.rememberapp.co.kr/job/posting/356029",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/356029"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡결제정산운영담당자핀테크",
+   "tier": "추천 직군",
+   "score": 70,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 결제/정산 운영 담당자 (핀테크)",
+   "url": "https://career.rememberapp.co.kr/job/posting/307097",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/307097"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "쿠팡|쿠팡이츠서비스가맹점cx운영pm",
+   "tier": "추천 직군",
+   "score": 70,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡이츠서비스] 가맹점 CX 운영 PM",
+   "url": "https://career.rememberapp.co.kr/job/posting/348931",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348931"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-23"
+  },
+  {
+   "key": "한국신용데이터|한국결제네트웍스kpn결제승인시스템운영엔지니어경력3년이상",
+   "tier": "추천 직군",
+   "score": 70,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)한국신용데이터",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 3.1,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/322151",
+   "title": "[한국결제네트웍스 - KPN] 결제 승인 시스템 운영 엔지니어 (경력 3년 이상)",
+   "url": "https://career.rememberapp.co.kr/job/posting/339046",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/339046"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~12년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "에이비일팔공|technicalsupportmanager",
+   "tier": "기술지원",
+   "score": 65,
+   "reasons": [
+    "기술지원 직무",
+    "평점 4"
+   ],
+   "company": "(주)에이비일팔공",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 4,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
+   "title": "Technical Support Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/348382",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348382"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~7년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "비바리퍼블리카|토스플레이스technicalaccountmanagerpos",
+   "tier": "기술지원",
+   "score": 65,
+   "reasons": [
+    "기술지원 직무",
+    "평점 3.6"
+   ],
+   "company": "(주)비바리퍼블리카",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": 3.6,
+   "review_count": 541,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/309507",
+   "title": "[토스플레이스] Technical Account Manager (POS)",
+   "url": "https://career.rememberapp.co.kr/job/posting/346848",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/346848"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "key": "올거나이즈코리아|technicalaccountmanager5년이상",
+   "tier": "기술지원",
+   "score": 65,
+   "reasons": [
+    "기술지원 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "올거나이즈코리아(주)",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 2.9,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/415135",
+   "title": "Technical Account Manager (5년 이상)",
+   "url": "https://career.rememberapp.co.kr/job/posting/356556",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/356556"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~20년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "아이넵|아이넵기술지원엔지니어경력",
+   "tier": "기술지원",
+   "score": 65,
+   "reasons": [
+    "기술지원 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)아이넵",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[아이넵] 기술지원 엔지니어 (경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360540",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360540"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "베슬에이아이코리아|technicalaccountmanager",
+   "tier": "기술지원",
+   "score": 65,
+   "reasons": [
+    "기술지원 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)베슬에이아이코리아",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Account Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/357551",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357551"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "두나무|증권플러스서비스기획자pm",
+   "tier": "추천 직군",
+   "score": 65,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인",
+    "경력 조건 맞음"
+   ],
+   "company": "두나무(주)",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "증권플러스 서비스 기획자(PM)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360429",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360429"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "6년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "비사이드코리아|customersuccessmanager",
+   "tier": "추천 직군",
+   "score": 60,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음",
+    "평점 4.5"
+   ],
+   "company": "(주)비사이드코리아",
+   "headhunter": false,
+   "location": "서울 영등포구",
+   "station": "여의도역",
+   "distance_km": 31.8,
+   "rating": 4.5,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/390117",
+   "title": "Customer Success Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/329060",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/329060"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-22"
+  },
+  {
+   "key": "현대오토에버|그룹웨어시스템운영및개발",
+   "tier": "추천 직군",
+   "score": 60,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음",
+    "평점 3.5"
+   ],
+   "company": "현대오토에버(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": 3.5,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/1306",
+   "title": "그룹웨어 시스템 운영 및 개발",
+   "url": "https://career.rememberapp.co.kr/job/posting/345153",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/345153"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2026-12-28",
+   "due_sort": "2026-12-28",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "바텍|바텍cs기술지원",
+   "tier": "기술지원",
+   "score": 55,
+   "reasons": [
+    "기술지원 직무",
+    "경력 조건 맞음",
+    "평점 낮음 2.3"
+   ],
+   "company": "(주)바텍",
+   "headhunter": false,
+   "location": "경기 화성시",
+   "station": "병점역",
+   "distance_km": 26.1,
+   "rating": 2.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/76137",
+   "title": "[바텍] CS 기술지원",
+   "url": "https://career.rememberapp.co.kr/job/posting/348003",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348003"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "2026-12-18",
+   "due_sort": "2026-12-18",
+   "first_seen": "2026-10-20"
+  },
+  {
+   "key": "쿠팡|technicalprogrammanagercoupangeatsengineering",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "Technical Program Manager(CoupangEats Engineering)",
+   "url": "https://career.rememberapp.co.kr/job/posting/326907",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/326907"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~19년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡stafftechnicalprogrammanagerauditautomation&dataanalytics",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "쿠팡_Staff Technical program manager (Audit Automation & Data Analytics)",
+   "url": "https://career.rememberapp.co.kr/job/posting/234810",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/234810"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "6~20년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡마켓플레이스프로그램매니저파트너셀러프로그램기획운영",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 광진구",
+   "station": "건대입구역",
+   "distance_km": 29.6,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 마켓플레이스 프로그램 매니저 (파트너·셀러 프로그램 기획/운영)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360770",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360770"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "key": "쿠팡|쿠팡고객경험cxpm",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 고객경험(CX) PM",
+   "url": "https://career.rememberapp.co.kr/job/posting/351130",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/351130"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-08"
+  },
+  {
+   "key": "쿠팡|tpm쿠팡이츠엔지니어링",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "TPM (쿠팡이츠 엔지니어링)",
+   "url": "https://career.rememberapp.co.kr/job/posting/341703",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/341703"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡프로그램매니저신규광고상품gtm전략및운영경력",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 광진구",
+   "station": "건대입구역",
+   "distance_km": 29.6,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 프로그램 매니저 (신규 광고 상품 GTM 전략 및 운영) (경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/334326",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/334326"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡이츠프로그램매니저광고전략",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡이츠] 프로그램 매니저 - 광고 전략",
+   "url": "https://career.rememberapp.co.kr/job/posting/315208",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/315208"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~13년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "플래티어|idt사업부문형상관리perforce솔루션엔지니어",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)플래티어",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.1,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/70379",
+   "title": "[IDT사업부문] 형상관리(Perforce) 솔루션 엔지니어",
+   "url": "https://career.rememberapp.co.kr/job/posting/224022",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/224022"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4~14년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "더파운더즈|anua아누아글로벌b2c마켓플레이스운영매니저md",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)더파운더즈",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 3.1,
+   "review_count": 165,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/331898",
+   "title": "[ANUA 아누아] 글로벌 B2C 마켓플레이스 운영 매니저 (MD)",
+   "url": "https://career.rememberapp.co.kr/job/posting/353577",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/353577"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2027-01-07",
+   "due_sort": "2027-01-07",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "로지스올|로지스올엔지니어링기술영업",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "로지스올(주)",
+   "headhunter": false,
+   "location": "서울 마포구",
+   "station": "홍대입구역",
+   "distance_km": 35.2,
+   "rating": 3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/351498",
+   "title": "[로지스올엔지니어링] 기술영업",
+   "url": "https://career.rememberapp.co.kr/job/posting/342870",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/342870"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2026-12-24",
+   "due_sort": "2026-12-24",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "모벤시스|기술지원ts팀기술지원엔지니어",
+   "tier": "기술지원",
+   "score": 50,
+   "reasons": [
+    "기술지원 직무"
+   ],
+   "company": "모벤시스(주)",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[기술지원(TS)팀] 기술지원 엔지니어",
+   "url": "https://career.rememberapp.co.kr/job/posting/345648",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/345648"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~8년",
+   "due": "2027-01-04",
+   "due_sort": "2027-01-04",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "아이넵|아이넵기술지원엔지니어신입",
+   "tier": "기술지원",
+   "score": 50,
+   "reasons": [
+    "기술지원 직무"
+   ],
+   "company": "(주)아이넵",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[아이넵] 기술지원 엔지니어 (신입)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360592",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360592"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "대원씨티에스|서버기술지원엔지니어",
+   "tier": "기술지원",
+   "score": 50,
+   "reasons": [
+    "기술지원 직무"
+   ],
+   "company": "대원씨티에스(주)",
+   "headhunter": false,
+   "location": "서울 영등포구",
+   "station": "여의도역",
+   "distance_km": 31.8,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "서버 기술지원 엔지니어",
+   "url": "https://career.rememberapp.co.kr/job/posting/359004",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359004"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "아이아이컴바인드|gentlemonsterglobaltechnicalsupportengineer",
+   "tier": "기술지원",
+   "score": 50,
+   "reasons": [
+    "기술지원 직무"
+   ],
+   "company": "(주)아이아이컴바인드",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[GENTLE MONSTER] Global Technical Support Engineer",
+   "url": "https://career.rememberapp.co.kr/job/posting/357887",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357887"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "컬쳐히어로|커머스cx운영담당자",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인"
+   ],
+   "company": "(주)컬쳐히어로",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "커머스 CX 운영 담당자",
+   "url": "https://career.rememberapp.co.kr/job/posting/360093",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360093"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "키다리스튜디오|콘텐츠정산운영담당계약직",
+   "tier": "추천 직군",
+   "score": 50,
+   "reasons": [
+    "인접 직무",
+    "API 서비스 도메인"
+   ],
+   "company": "(주)키다리스튜디오",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "콘텐츠 정산 운영 담당 (계약직)",
+   "url": "https://career.rememberapp.co.kr/job/posting/359932",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359932"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "에이비일팔공|customersuccessmanagerreselling",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "평점 4"
+   ],
+   "company": "(주)에이비일팔공",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 4,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
+   "title": "Customer Success Manager - Reselling",
+   "url": "https://career.rememberapp.co.kr/job/posting/353730",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/353730"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~7년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-22"
+  },
+  {
+   "key": "에이비일팔공|customersuccessmanagerairbridge",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "평점 4"
+   ],
+   "company": "(주)에이비일팔공",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 4,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
+   "title": "Customer Success Manager - Airbridge",
+   "url": "https://career.rememberapp.co.kr/job/posting/350017",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/350017"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~7년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-28"
+  },
+  {
+   "key": "알티엠|technicalpmpmo",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "평점 3.9"
+   ],
+   "company": "(주)알티엠",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 3.9,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/447943",
+   "title": "Technical PM (PMO)",
+   "url": "https://career.rememberapp.co.kr/job/posting/322105",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/322105"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "비바리퍼블리카|토스뱅크customersuccessmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "평점 3.6"
+   ],
+   "company": "(주)비바리퍼블리카",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": 3.6,
+   "review_count": 541,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/309507",
+   "title": "[토스뱅크] Customer Success Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/359240",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359240"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "마키나락스|solutionsarchitecttechnicalpresales",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)마키나락스",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": 2.9,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/369458",
+   "title": "Solutions Architect (Technical Pre-sales)",
+   "url": "https://career.rememberapp.co.kr/job/posting/357182",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357182"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "마크비전코리아|seniorcustomersuccessmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)마크비전코리아",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": 2.9,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/395220",
+   "title": "Senior Customer Success Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/340463",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/340463"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "엘케이엔지니어링|해외기술영업영어직원",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)엘케이엔지니어링",
+   "headhunter": false,
+   "location": "경기 화성시",
+   "station": "병점역",
+   "distance_km": 26.1,
+   "rating": 2.8,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/321862",
+   "title": "해외기술영업(영어)직원",
+   "url": "https://career.rememberapp.co.kr/job/posting/360959",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360959"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~10년",
+   "due": "2027-01-03",
+   "due_sort": "2027-01-03",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "씨에스쉐어링|b2b기술영업담당자과장~차장급",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "씨에스쉐어링(주)",
+   "headhunter": false,
+   "location": "서울 강서구",
+   "station": "까치산역",
+   "distance_km": 36.6,
+   "rating": 2.8,
+   "review_count": 132,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/358548",
+   "title": "B2B 기술영업담당자(과장~차장급)",
+   "url": "https://career.rememberapp.co.kr/job/posting/329210",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/329210"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "씨앤토트|데이터기술영업presales",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "씨앤토트(주)",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "데이터 기술영업 (Pre-Sales)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360630",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360630"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~20년",
+   "due": "2027-01-15",
+   "due_sort": "2027-01-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "씨앤토트|클라우드기술영업presales",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "씨앤토트(주)",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "클라우드 기술영업 (Pre-Sales)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360622",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360622"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~20년",
+   "due": "2027-01-15",
+   "due_sort": "2027-01-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "켐피아|b2b기술영업고분자기능성첨가제기술영업",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)켐피아",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "B2B 기술영업 (고분자 기능성 첨가제 기술영업)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361002",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361002"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2027-01-31",
+   "due_sort": "2027-01-31",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "켐피아|b2b기술영업전자재료불소화합물기술영업",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)켐피아",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "B2B 기술영업(전자재료·불소화합물 기술영업)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360996",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360996"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8년↑",
+   "due": "2026-12-31",
+   "due_sort": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "마드라스체크|플로우엔터프라이즈기술영업담당자",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "마드라스체크(주)",
+   "headhunter": false,
+   "location": "서울 영등포구",
+   "station": "여의도역",
+   "distance_km": 31.8,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[플로우] 엔터프라이즈 기술영업 담당자",
+   "url": "https://career.rememberapp.co.kr/job/posting/360898",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360898"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "2027-01-10",
+   "due_sort": "2027-01-10",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "파인더갭|기술영업담당자",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "파인더갭(주)",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "기술영업 담당자",
+   "url": "https://career.rememberapp.co.kr/job/posting/360812",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360812"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4년↑",
+   "due": "2026-12-31",
+   "due_sort": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "쿤텍|쿤텍보안솔루션기술영업",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿤텍(주)",
+   "headhunter": false,
+   "location": "경기 성남시 수정구",
+   "station": "모란역",
+   "distance_km": 17.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[쿤텍] 보안 솔루션 기술영업",
+   "url": "https://career.rememberapp.co.kr/job/posting/360463",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360463"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4~30년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "셀키에이아이|aiplatformpm리드팀장~cto트랙",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)셀키에이아이",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "AI Platform PM 리드 (팀장~CTO 트랙)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360387",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360387"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8~20년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "비올메디컬|글로벌k메디컬뷰티품질기술팀qa",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비올메디컬",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[글로벌 K-메디컬뷰티] 품질기술팀 (QA)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360158",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360158"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8년↑",
+   "due": "2026-12-31",
+   "due_sort": "2026-12-31",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "이모션텍|더모션기술영업",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "이모션텍(주)",
+   "headhunter": false,
+   "location": "서울 금천구",
+   "station": "가산디지털단지역",
+   "distance_km": 30.4,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[더모션] 기술영업",
+   "url": "https://career.rememberapp.co.kr/job/posting/359818",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359818"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~20년",
+   "due": "2026-12-31",
+   "due_sort": "2026-12-31",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "엘리스|엘리스클라우드테크니컬프로그램매니저",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)엘리스",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[엘리스] 클라우드 테크니컬 프로그램 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/297200",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/297200"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "엔닷라이트|ai설계자동화tpmtechnicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)엔닷라이트",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "AI 설계자동화 TPM (Technical Project Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360926",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360926"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "엔닷라이트|b2btechnicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)엔닷라이트",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "B2B Technical Project Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/360214",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360214"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "인핸스|technicalprogrammanageragentos",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)인핸스",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Program Manager (AgentOS)",
+   "url": "https://career.rememberapp.co.kr/job/posting/359980",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359980"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "툴리스러쎌코터스코리아|품질팀대리~과장급qa&technicalservice",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "툴리스러쎌코터스코리아(주)",
+   "headhunter": false,
+   "location": "경기 안산시 단원구",
+   "station": "중앙역",
+   "distance_km": 25.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "품질팀 대리~과장급 (QA & Technical Service)",
+   "url": "https://career.rememberapp.co.kr/job/posting/328634",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/328634"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2026-12-28",
+   "due_sort": "2026-12-28",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "베슬에이아이코리아|technicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)베슬에이아이코리아",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Project Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/357568",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357568"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "뤼튼테크놀로지스|erptechnicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)뤼튼테크놀로지스",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "ERP Technical Project Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/356603",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/356603"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "스트라드비젼|technicalprojectmanagere2e",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)스트라드비젼",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Project Manager (E2E)",
+   "url": "https://career.rememberapp.co.kr/job/posting/317830",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/317830"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "크라우드웍스|제조aitpmtechnicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)크라우드웍스",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[제조AI] TPM (Technical Project Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/352341",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/352341"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "크라우드웍스|tpmtechnicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)크라우드웍스",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "TPM (Technical Project Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/351918",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/351918"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "원프레딕트|tpmtechnicalprogramproductmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)원프레딕트",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "TPM(Technical Program/Product Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/293531",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/293531"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "베슬에이아이코리아|technicalprogrammanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)베슬에이아이코리아",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Program Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/332344",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/332344"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "6년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "스트라드비젼|technicalprojectmanager",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)스트라드비젼",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Project Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/300605",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/300605"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "엔카닷컴|qaengineer12개월계약직경력2년이상",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "엔카닷컴(주)",
+   "headhunter": false,
+   "location": "서울 중구",
+   "station": "서울역",
+   "distance_km": 33.3,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "QA Engineer (12개월 계약직 / 경력 2년 이상)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361039",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361039"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "2년↑",
+   "due": "2026-12-28",
+   "due_sort": "2026-12-28",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "두산디지털이노베이션|보안솔루션엔지니어",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)두산 디지털이노베이션",
+   "headhunter": false,
+   "location": "서울 중구",
+   "station": "서울역",
+   "distance_km": 33.3,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "보안솔루션 엔지니어",
+   "url": "https://career.rememberapp.co.kr/job/posting/360750",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360750"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "2026-12-27",
+   "due_sort": "2026-12-27",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "퓨처메인|퓨처메인솔루션pm",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "퓨처메인(주)",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "퓨처메인 솔루션 PM",
+   "url": "https://career.rememberapp.co.kr/job/posting/354276",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/354276"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "2026-12-25",
+   "due_sort": "2026-12-25",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "쿤텍|쿤텍보안솔루션엔지니어crowdstrikezscaler",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "쿤텍(주)",
+   "headhunter": false,
+   "location": "경기 성남시 수정구",
+   "station": "모란역",
+   "distance_km": 17.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[쿤텍] 보안 솔루션 엔지니어(CrowdStrike / Zscaler)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360457",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360457"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "어니스트에이아이|어니스트ai솔루션엔지니어팀lead",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)어니스트에이아이",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[어니스트AI] 솔루션 엔지니어팀 Lead",
+   "url": "https://career.rememberapp.co.kr/job/posting/292128",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/292128"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~13년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "알로스타|ai헬스케어서비스기획자",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)알로스타",
+   "headhunter": false,
+   "location": "서울 강서구",
+   "station": "까치산역",
+   "distance_km": 36.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[AI 헬스케어] 서비스 기획자",
+   "url": "https://career.rememberapp.co.kr/job/posting/360918",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360918"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "동우화인켐|동우화인켐시스템운영",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "동우화인켐(주)",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[동우화인켐] 시스템 운영",
+   "url": "https://career.rememberapp.co.kr/job/posting/360514",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360514"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "2026-12-21",
+   "due_sort": "2026-12-21",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "에이버튼|사업팀글로벌게임사업서비스운영매니저",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)에이버튼",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[사업팀] 글로벌 게임 사업·서비스 운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/360482",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360482"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "에스씨케이컴퍼니|aiservicebuilder&pmgenaillm",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)에스씨케이컴퍼니",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "AI Service Builder & PM (GenAI / LLM)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360349",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360349"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "6~12년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "팔로우미코스메틱|로지킴재무인사운영매니저",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "팔로우미코스메틱(주)",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[로지킴] 재무·인사운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/360565",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360565"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "비나우|경력시니어총무it운영매니저",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비나우",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[경력] 시니어 총무·IT 운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/360388",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360388"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "인라이플|cx운영담당",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)인라이플",
+   "headhunter": false,
+   "location": "서울 구로구",
+   "station": "구로디지털단지역",
+   "distance_km": 29.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "CX/운영담당",
+   "url": "https://career.rememberapp.co.kr/job/posting/360334",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360334"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "비티소프트|서비스기획경력",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비티소프트",
+   "headhunter": false,
+   "location": "서울 구로구",
+   "station": "구로디지털단지역",
+   "distance_km": 29.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "서비스 기획(경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360320",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360320"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "2027-01-07",
+   "due_sort": "2027-01-07",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "삼양식품|삼양라운드스퀘어고객성공매니저csm",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "삼양식품(주)",
+   "headhunter": false,
+   "location": "서울 중구",
+   "station": "서울역",
+   "distance_km": 33.3,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[삼양라운드스퀘어] 고객 성공 매니저(CSM)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360235",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360235"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "리에종드로렌|리에종드로렌고객지원팀장",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)리에종드로렌",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[리에종 드 로렌] 고객지원팀장",
+   "url": "https://career.rememberapp.co.kr/job/posting/357945",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357945"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "7~15년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "비스텔리젼스|비스텔리젼스customersuccesspartner기술영업",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비스텔리젼스",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[비스텔리젼스] Customer Success Partner (기술영업)",
+   "url": "https://career.rememberapp.co.kr/job/posting/354211",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/354211"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-22"
+  },
+  {
+   "key": "비에스한양|주bs한양고객지원팀하자소송담당",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비에스한양",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "(주)BS한양 고객지원팀(하자소송 담당)",
+   "url": "https://career.rememberapp.co.kr/job/posting/353376",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/353376"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "6~16년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-22"
+  },
+  {
+   "key": "비브라토|csm고객성공매니저경력",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)비브라토",
+   "headhunter": false,
+   "location": "서울 서대문구",
+   "station": "신촌역",
+   "distance_km": 34.6,
+   "rating": null,
+   "review_count": 0,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/523870",
+   "title": "CSM(고객 성공 매니저) 경력",
+   "url": "https://career.rememberapp.co.kr/job/posting/348618",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348618"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-20"
+  },
+  {
+   "key": "cj올리브네트웍스|고객성공매니저csm",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "CJ올리브네트웍스(주)",
+   "headhunter": false,
+   "location": "서울 용산구",
+   "station": "용산역",
+   "distance_km": 31.0,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "고객성공매니저(CSM)",
+   "url": "https://career.rememberapp.co.kr/job/posting/304607",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/304607"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4~12년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "프렌트립|웰니스프로그램기획운영매니저",
+   "tier": "추천 직군",
+   "score": 45,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음"
+   ],
+   "company": "(주)프렌트립",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "웰니스 프로그램 기획/운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/299770",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/299770"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "마티니아이오|고객성공매니저customersuccessmanager",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)마티니아이오",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": 3.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/422455",
+   "title": "고객성공매니저 (Customer Success Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/358881",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/358881"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "쿠팡|쿠팡로켓그로스테크니컬pm계약직전환가능",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 광진구",
+   "station": "건대입구역",
+   "distance_km": 29.6,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 로켓그로스 테크니컬 PM (계약직/전환 가능)",
+   "url": "https://career.rememberapp.co.kr/job/posting/357391",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/357391"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿠팡|쿠팡카탈로그운영이슈관리및프로세스개선pm",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 광진구",
+   "station": "건대입구역",
+   "distance_km": 29.6,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 카탈로그 운영 이슈 관리 및 프로세스 개선 PM",
+   "url": "https://career.rememberapp.co.kr/job/posting/360496",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360496"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~8년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "쿠팡|쿠팡고객경험개선pm주니어",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 고객경험 개선 PM (주니어)",
+   "url": "https://career.rememberapp.co.kr/job/posting/311707",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/311707"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "바이다|기술영업technicalsales",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음",
+    "평점 낮음 2.4"
+   ],
+   "company": "(주)바이다",
+   "headhunter": false,
+   "location": "서울 중구",
+   "station": "서울역",
+   "distance_km": 33.3,
+   "rating": 2.4,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/393193",
+   "title": "기술영업 (Technical Sales)",
+   "url": "https://career.rememberapp.co.kr/job/posting/336557",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/336557"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "프로메디우스|프로메디우스cxcustomerexperiencemanager",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음",
+    "평점 낮음 2.3"
+   ],
+   "company": "프로메디우스(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 2.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/393516",
+   "title": "[프로메디우스] CX(Customer Experience) Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/336371",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/336371"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3년↑",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "크리에이티브멋|기술영업technicalsales",
+   "tier": "추천 직군",
+   "score": 35,
+   "reasons": [
+    "인접 직무",
+    "경력 조건 맞음",
+    "평점 낮음 1.8"
+   ],
+   "company": "(주)크리에이티브멋",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": 1.8,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/418250",
+   "title": "기술 영업(Technical Sales)",
+   "url": "https://career.rememberapp.co.kr/job/posting/306387",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/306387"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "8~10년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "마키나락스|qaengineer계약직",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)마키나락스",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": 2.9,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/369458",
+   "title": "QA Engineer (계약직)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361122",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361122"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "클로봇|사족보행로봇기술영업담당자",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)클로봇",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "사족보행로봇 기술 영업 담당자",
+   "url": "https://career.rememberapp.co.kr/job/posting/360631",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360631"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "4~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "퓨처메인|퓨처메인기술영업담당자경력",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "퓨처메인(주)",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "퓨처메인 기술영업 담당자(경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/358753",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/358753"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~7년",
+   "due": "2026-12-25",
+   "due_sort": "2026-12-25",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "엠서클|웰다서비스운영지원담당자",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)엠서클",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[웰다] 서비스 운영 지원 담당자",
+   "url": "https://career.rememberapp.co.kr/job/posting/359290",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359290"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "이니노스|안전보건솔루션b2b기술영업및pm경력직",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)이니노스",
+   "headhunter": false,
+   "location": "서울 영등포구",
+   "station": "여의도역",
+   "distance_km": 31.8,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "안전보건 솔루션 B2B 기술영업 및 PM 경력직",
+   "url": "https://career.rememberapp.co.kr/job/posting/359269",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359269"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "서북|서북포토이즘tpmtechnicalprogrammanager",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)서북",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[서북/포토이즘] TPM (Technical Program Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/348695",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348695"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~7년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "쿼시|cs매니저customersupportmanager",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "쿼시(주)",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": 0,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/398496",
+   "title": "CS 매니저 (Customer Support Manager)",
+   "url": "https://career.rememberapp.co.kr/job/posting/347869",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/347869"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-18"
+  },
+  {
+   "key": "노타|technicaloperationsqaengineer",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)노타",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[Technical Operations] QA Engineer",
+   "url": "https://career.rememberapp.co.kr/job/posting/344059",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/344059"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "10~20년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-05"
+  },
+  {
+   "key": "무신사|technicalprogrammanager",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)무신사",
+   "headhunter": false,
+   "location": "서울",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "Technical Program Manager",
+   "url": "https://career.rememberapp.co.kr/job/posting/274971",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/274971"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "퓨처메인|퓨처메인소음진동솔루션엔지니어",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "퓨처메인(주)",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "퓨처메인 소음진동 솔루션 엔지니어",
+   "url": "https://career.rememberapp.co.kr/job/posting/360810",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360810"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "2026-12-25",
+   "due_sort": "2026-12-25",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "스펙터|qaengineer—aiproductquality3년~8년",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)스펙터",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "QA Engineer — AI Product Quality (3년~8년)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360278",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360278"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~8년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "째깍악어|서비스운영리드growthoperationslead",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "째깍악어(주)",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "서비스운영 리드 (Growth Operations Lead)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361073",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361073"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "에어빌리티|coo직속전략운영매니저",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "에어빌리티(주)",
+   "headhunter": false,
+   "location": "경기 용인시 기흥구",
+   "station": "기흥역",
+   "distance_km": 0.9,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "COO 직속 전략·운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/360764",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360764"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "네비웍스|네비웍스글로벌마케팅서비스기획",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)네비웍스",
+   "headhunter": false,
+   "location": "경기 안양시 동안구",
+   "station": "안양역",
+   "distance_km": 18.8,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[네비웍스] 글로벌 마케팅/서비스 기획",
+   "url": "https://career.rememberapp.co.kr/job/posting/352756",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/352756"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "3~7년",
+   "due": "2027-02-08",
+   "due_sort": "2027-02-08",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "파인더갭|취약점운영프로그램pm10년이상",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "파인더갭(주)",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "취약점 운영 프로그램 PM(10년이상)",
+   "url": "https://career.rememberapp.co.kr/job/posting/358805",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/358805"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "10년↑",
+   "due": "2026-12-25",
+   "due_sort": "2026-12-25",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "녹십자웰빙|고객상담cs및voc관리계약직",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)녹십자웰빙",
+   "headhunter": false,
+   "location": "서울 왕십리",
+   "station": null,
+   "distance_km": null,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "고객상담(CS) 및 VOC관리 (계약직)",
+   "url": "https://career.rememberapp.co.kr/job/posting/360859",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360859"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "2~5년",
+   "due": "2026-12-20",
+   "due_sort": "2026-12-20",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "코스알엑스|cxcustomerexperience담당경력",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)코스알엑스",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "CX (Customer Experience) 담당 (경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/359614",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359614"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "key": "맘편한세상|산후고객cs담당자사회복지사우대",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)맘편한세상",
+   "headhunter": false,
+   "location": "서울 서초구",
+   "station": "교대역",
+   "distance_km": 25.6,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "산후 고객 CS 담당자 (사회복지사 우대)",
+   "url": "https://career.rememberapp.co.kr/job/posting/359735",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/359735"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "에이블리코퍼레이션|cx가디언고객상담직군",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)에이블리코퍼레이션",
+   "headhunter": false,
+   "location": "서울 성동구",
+   "station": "성수역",
+   "distance_km": 30.2,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "CX 가디언 (고객상담직군)",
+   "url": "https://career.rememberapp.co.kr/job/posting/356938",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/356938"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~7년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "카카오스타일|유저고객센터운영매니저",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)카카오스타일",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "유저 고객센터 운영 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/349972",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/349972"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "5~8년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-11-22"
+  },
+  {
+   "key": "쿼터풀|쿼터풀고객지원경험매니저",
+   "tier": "추천 직군",
+   "score": 30,
+   "reasons": [
+    "인접 직무"
+   ],
+   "company": "(주)쿼터풀",
+   "headhunter": false,
+   "location": "경기 성남시 분당구",
+   "station": "정자역",
+   "distance_km": 10.1,
+   "rating": null,
+   "review_count": 0,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/546008",
+   "title": "[쿼터풀] 고객 지원·경험 매니저",
+   "url": "https://career.rememberapp.co.kr/job/posting/330862",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/330862"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "바텍|바텍서비스기획리더급",
+   "tier": "추천 직군",
+   "score": 20,
+   "reasons": [
+    "인접 직무",
+    "평점 낮음 2.3"
+   ],
+   "company": "(주)바텍",
+   "headhunter": false,
+   "location": "경기 화성시",
+   "station": "병점역",
+   "distance_km": 26.1,
+   "rating": 2.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/76137",
+   "title": "[바텍] 서비스 기획(리더급)",
+   "url": "https://career.rememberapp.co.kr/job/posting/348004",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348004"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "12~20년",
+   "due": "2026-12-18",
+   "due_sort": "2026-12-18",
+   "first_seen": "2026-10-20"
+  },
+  {
+   "key": "가제트코리아|고객지원팀고객경험담당매니저2년↑",
+   "tier": "추천 직군",
+   "score": 20,
+   "reasons": [
+    "인접 직무",
+    "평점 낮음 2.3"
+   ],
+   "company": "가제트코리아(주)",
+   "headhunter": false,
+   "location": "서울 강서구",
+   "station": "까치산역",
+   "distance_km": 36.6,
+   "rating": 2.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/396249",
+   "title": "[고객지원팀]고객 경험 담당 매니저(2년↑)",
+   "url": "https://career.rememberapp.co.kr/job/posting/348406",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348406"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "2~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-20"
+  },
+  {
+   "key": "가제트코리아|고객지원팀주간담당매니저신입경력",
+   "tier": "추천 직군",
+   "score": 20,
+   "reasons": [
+    "인접 직무",
+    "평점 낮음 2.3"
+   ],
+   "company": "가제트코리아(주)",
+   "headhunter": false,
+   "location": "서울 강서구",
+   "station": "까치산역",
+   "distance_km": 36.6,
+   "rating": 2.3,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/396249",
+   "title": "[고객지원팀] 주간 담당 매니저(신입.경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/348405",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/348405"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "2~5년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-10-20"
+  },
+  {
+   "key": "포페런츠|cscx고객경험매니저신입경력",
+   "tier": "추천 직군",
+   "score": 20,
+   "reasons": [
+    "인접 직무",
+    "평점 낮음 2.2"
+   ],
+   "company": "(주)포페런츠",
+   "headhunter": false,
+   "location": "서울 영등포구",
+   "station": "여의도역",
+   "distance_km": 31.8,
+   "rating": 2.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/482659",
+   "title": "CS/CX 고객경험 매니저 (신입·경력)",
+   "url": "https://career.rememberapp.co.kr/job/posting/302945",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/302945"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "경력무관",
+   "due": "2026-12-31",
+   "due_sort": "2026-12-31",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "쿠팡|쿠팡고객경험개선pm경력2년이상주니어",
+   "tier": "추천 직군",
+   "score": 15,
+   "reasons": [
+    "인접 직무",
+    "주니어 대상"
+   ],
+   "company": "쿠팡(주)",
+   "headhunter": false,
+   "location": "서울 송파구",
+   "station": "잠실역",
+   "distance_km": 26.4,
+   "rating": 3.2,
+   "review_count": null,
+   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
+   "title": "[쿠팡] 고객경험 개선 PM (경력2년이상/주니어)",
+   "url": "https://career.rememberapp.co.kr/job/posting/313080",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/313080"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "2~4년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "key": "켐피아|신입채용b2b기술영업고분자기능성첨가제기술영업",
+   "tier": "추천 직군",
+   "score": 10,
+   "reasons": [
+    "인접 직무",
+    "주니어 대상"
+   ],
+   "company": "(주)켐피아",
+   "headhunter": false,
+   "location": "경기 수원시 영통구",
+   "station": "수원역",
+   "distance_km": 9.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[신입 채용] B2B 기술영업 (고분자 기능성 첨가제 기술영업)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361001",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361001"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "0~2년",
+   "due": "2027-01-31",
+   "due_sort": "2027-01-31",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "코윈로보틱스|일반물류이차전지분야기술영업담당자신입~경력3년이하동탄사업장근무",
+   "tier": "추천 직군",
+   "score": 10,
+   "reasons": [
+    "인접 직무",
+    "주니어 대상"
+   ],
+   "company": "(주)코윈로보틱스",
+   "headhunter": false,
+   "location": "경기 화성시",
+   "station": "병점역",
+   "distance_km": 26.1,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "일반물류/이차전지 분야 기술영업 담당자 (신입~경력 3년 이하)_동탄사업장 근무",
+   "url": "https://career.rememberapp.co.kr/job/posting/360942",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/360942"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~3년",
+   "due": "2026-12-28",
+   "due_sort": "2026-12-28",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "위대한상상|merchantgrowthb2bsalesmanager제휴영업4년이하",
+   "tier": "추천 직군",
+   "score": 10,
+   "reasons": [
+    "인접 직무",
+    "주니어 대상"
+   ],
+   "company": "(주)위대한상상",
+   "headhunter": false,
+   "location": "서울 강남구",
+   "station": "강남역",
+   "distance_km": 25.7,
+   "rating": null,
+   "review_count": null,
+   "jobplanet_url": null,
+   "title": "[Merchant Growth] B2B Sales Manager (제휴영업/4년 이하)",
+   "url": "https://career.rememberapp.co.kr/job/posting/361052",
+   "links": {
+    "remember": "https://career.rememberapp.co.kr/job/posting/361052"
+   },
+   "sources": [
+    "remember"
+   ],
+   "experience": "1~4년",
+   "due": "상시채용",
+   "due_sort": "9999-99-99",
+   "first_seen": "2026-12-15"
+  },
+  {
    "key": "엔에이치엔케이씨피|nhnkcp결제서비스기술지원담당15년",
    "tier": "기술지원",
    "score": 90,
@@ -85,36 +3433,6 @@
    "due": "2027-01-22",
    "due_sort": "2027-01-22",
    "first_seen": "2026-11-29"
-  },
-  {
-   "key": "비바리퍼블리카|토스플레이스technicalaccountmanager결제플랫폼",
-   "tier": "기술지원",
-   "score": 85,
-   "reasons": [
-    "기술지원 직무",
-    "API 서비스 도메인",
-    "평점 3.6"
-   ],
-   "company": "(주)비바리퍼블리카",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": 3.6,
-   "review_count": 541,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/309507",
-   "title": "[토스플레이스] Technical Account Manager (결제/플랫폼)",
-   "url": "https://career.rememberapp.co.kr/job/posting/346548",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/346548"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-16"
   },
   {
    "key": "카카오페이|계약직기술지원담당자온라인결제서비스",
@@ -327,96 +3645,6 @@
    "first_seen": "2026-11-08"
   },
   {
-   "key": "쿠팡|seniortechnicalprogrammanagerrocketpay",
-   "tier": "추천 직군",
-   "score": 70,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "Senior, Technical Program Manager (Rocket Pay)",
-   "url": "https://career.rememberapp.co.kr/job/posting/356029",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/356029"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡결제정산운영담당자핀테크",
-   "tier": "추천 직군",
-   "score": 70,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 결제/정산 운영 담당자 (핀테크)",
-   "url": "https://career.rememberapp.co.kr/job/posting/307097",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/307097"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "key": "쿠팡|쿠팡이츠서비스가맹점cx운영pm",
-   "tier": "추천 직군",
-   "score": 70,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡이츠서비스] 가맹점 CX 운영 PM",
-   "url": "https://career.rememberapp.co.kr/job/posting/348931",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348931"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-23"
-  },
-  {
    "key": "제이투이|devopssm여의도생명보험사시스템운영10",
    "tier": "추천 직군",
    "score": 70,
@@ -445,36 +3673,6 @@
    "due": "2026-12-25",
    "due_sort": "2026-12-25",
    "first_seen": "2026-11-29"
-  },
-  {
-   "key": "한국신용데이터|한국결제네트웍스kpn결제승인시스템운영엔지니어경력3년이상",
-   "tier": "추천 직군",
-   "score": 70,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)한국신용데이터",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 3.1,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/322151",
-   "title": "[한국결제네트웍스 - KPN] 결제 승인 시스템 운영 엔지니어 (경력 3년 이상)",
-   "url": "https://career.rememberapp.co.kr/job/posting/339046",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/339046"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~12년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
   },
   {
    "key": "엔에이치엔케이씨피|nhnkcp법인pg영업및가맹점관리1년이상",
@@ -565,64 +3763,6 @@
    "due": "2027-01-08",
    "due_sort": "2027-01-08",
    "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에이비일팔공|technicalsupportmanager",
-   "tier": "기술지원",
-   "score": 65,
-   "reasons": [
-    "기술지원 직무",
-    "평점 4"
-   ],
-   "company": "(주)에이비일팔공",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 4,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
-   "title": "Technical Support Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/348382",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348382"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~7년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "key": "비바리퍼블리카|토스플레이스technicalaccountmanagerpos",
-   "tier": "기술지원",
-   "score": 65,
-   "reasons": [
-    "기술지원 직무",
-    "평점 3.6"
-   ],
-   "company": "(주)비바리퍼블리카",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": 3.6,
-   "review_count": 541,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/309507",
-   "title": "[토스플레이스] Technical Account Manager (POS)",
-   "url": "https://career.rememberapp.co.kr/job/posting/346848",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/346848"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-16"
   },
   {
    "key": "영사이언스|fagfas팀lonzaqctesting관련제품기술지원담당채용",
@@ -741,35 +3881,6 @@
    "due": "2026-12-27",
    "due_sort": "2026-12-27",
    "first_seen": "2026-11-08"
-  },
-  {
-   "key": "올거나이즈코리아|technicalaccountmanager5년이상",
-   "tier": "기술지원",
-   "score": 65,
-   "reasons": [
-    "기술지원 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "올거나이즈코리아(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 2.9,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/415135",
-   "title": "Technical Account Manager (5년 이상)",
-   "url": "https://career.rememberapp.co.kr/job/posting/356556",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/356556"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~20년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
   },
   {
    "key": "스카우트|금융공공si프로젝트수행pmpl",
@@ -2050,94 +5161,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "key": "아이넵|아이넵기술지원엔지니어경력",
-   "tier": "기술지원",
-   "score": 65,
-   "reasons": [
-    "기술지원 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)아이넵",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[아이넵] 기술지원 엔지니어 (경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360540",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360540"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "베슬에이아이코리아|technicalaccountmanager",
-   "tier": "기술지원",
-   "score": 65,
-   "reasons": [
-    "기술지원 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)베슬에이아이코리아",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Account Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/357551",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/357551"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "두나무|증권플러스서비스기획자pm",
-   "tier": "추천 직군",
-   "score": 65,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인",
-    "경력 조건 맞음"
-   ],
-   "company": "두나무(주)",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "증권플러스 서비스 기획자(PM)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360429",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360429"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
    "key": "씽킹데이터코리아|customersuccessleadenterprisecsmleader",
    "tier": "추천 직군",
    "score": 60,
@@ -2165,36 +5188,6 @@
    "experience": "5년↑",
    "due": "2027-01-08",
    "due_sort": "2027-01-08",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "key": "비사이드코리아|customersuccessmanager",
-   "tier": "추천 직군",
-   "score": 60,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음",
-    "평점 4.5"
-   ],
-   "company": "(주)비사이드코리아",
-   "headhunter": false,
-   "location": "서울 영등포구",
-   "station": "여의도역",
-   "distance_km": 31.8,
-   "rating": 4.5,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/390117",
-   "title": "Customer Success Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/329060",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/329060"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
    "first_seen": "2026-11-22"
   },
   {
@@ -2403,38 +5396,6 @@
     "jobkorea"
    ],
    "experience": "3년↑",
-   "due": "2026-12-28",
-   "due_sort": "2026-12-28",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "현대오토에버|그룹웨어시스템운영및개발",
-   "tier": "추천 직군",
-   "score": 60,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음",
-    "평점 3.5"
-   ],
-   "company": "현대오토에버㈜",
-   "headhunter": false,
-   "location": "서울 중구",
-   "station": "서울역",
-   "distance_km": 33.3,
-   "rating": 3.5,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/1306",
-   "title": "그룹웨어 시스템 운영 및 개발",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520494",
-   "links": {
-    "jobkorea": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520494",
-    "remember": "https://career.rememberapp.co.kr/job/posting/345153"
-   },
-   "sources": [
-    "jobkorea",
-    "remember"
-   ],
-   "experience": "5년↑",
    "due": "2026-12-28",
    "due_sort": "2026-12-28",
    "first_seen": "2026-12-12"
@@ -2677,36 +5638,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "key": "바텍|바텍cs기술지원",
-   "tier": "기술지원",
-   "score": 55,
-   "reasons": [
-    "기술지원 직무",
-    "경력 조건 맞음",
-    "평점 낮음 2.3"
-   ],
-   "company": "(주)바텍",
-   "headhunter": false,
-   "location": "경기 화성시",
-   "station": "병점역",
-   "distance_km": 26.1,
-   "rating": 2.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/76137",
-   "title": "[바텍] CS 기술지원",
-   "url": "https://career.rememberapp.co.kr/job/posting/348003",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348003"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "2026-12-18",
-   "due_sort": "2026-12-18",
-   "first_seen": "2026-10-20"
-  },
-  {
    "key": "이오스페이먼츠|안양가맹점영업지원사무직채용pgvan가맹점",
    "tier": "추천 직군",
    "score": 55,
@@ -2828,209 +5759,6 @@
    "experience": "5년↑",
    "due": "2027-01-29",
    "due_sort": "2027-01-29",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|technicalprogrammanagercoupangeatsengineering",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "Technical Program Manager(CoupangEats Engineering)",
-   "url": "https://career.rememberapp.co.kr/job/posting/326907",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/326907"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~19년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡stafftechnicalprogrammanagerauditautomation&dataanalytics",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "쿠팡_Staff Technical program manager (Audit Automation & Data Analytics)",
-   "url": "https://career.rememberapp.co.kr/job/posting/234810",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/234810"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6~20년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡마켓플레이스프로그램매니저파트너셀러프로그램기획운영",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 광진구",
-   "station": "건대입구역",
-   "distance_km": 29.6,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 마켓플레이스 프로그램 매니저 (파트너·셀러 프로그램 기획/운영)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360770",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360770"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "key": "쿠팡|쿠팡고객경험cxpm",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 고객경험(CX) PM",
-   "url": "https://career.rememberapp.co.kr/job/posting/351130",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/351130"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-08"
-  },
-  {
-   "key": "쿠팡|tpm쿠팡이츠엔지니어링",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "TPM (쿠팡이츠 엔지니어링)",
-   "url": "https://career.rememberapp.co.kr/job/posting/341703",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/341703"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡프로그램매니저신규광고상품gtm전략및운영경력",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 광진구",
-   "station": "건대입구역",
-   "distance_km": 29.6,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 프로그램 매니저 (신규 광고 상품 GTM 전략 및 운영) (경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/334326",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/334326"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡이츠프로그램매니저광고전략",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡이츠] 프로그램 매니저 - 광고 전략",
-   "url": "https://career.rememberapp.co.kr/job/posting/315208",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/315208"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~13년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
    "first_seen": "2026-11-29"
   },
   {
@@ -3210,64 +5938,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "key": "플래티어|idt사업부문형상관리perforce솔루션엔지니어",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)플래티어",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.1,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/70379",
-   "title": "[IDT사업부문] 형상관리(Perforce) 솔루션 엔지니어",
-   "url": "https://career.rememberapp.co.kr/job/posting/224022",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/224022"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4~14년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "더파운더즈|anua아누아글로벌b2c마켓플레이스운영매니저md",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)더파운더즈",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 3.1,
-   "review_count": 165,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/331898",
-   "title": "[ANUA 아누아] 글로벌 B2C 마켓플레이스 운영 매니저 (MD)",
-   "url": "https://career.rememberapp.co.kr/job/posting/353577",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/353577"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "2027-01-07",
-   "due_sort": "2027-01-07",
-   "first_seen": "2026-12-12"
-  },
-  {
    "key": "오픈베이스|보안솔루션엔지니어채용",
    "tier": "추천 직군",
    "score": 50,
@@ -3324,35 +5994,6 @@
    "due": "2026-12-31",
    "due_sort": "2026-12-31",
    "first_seen": "2026-11-22"
-  },
-  {
-   "key": "로지스올|로지스올엔지니어링기술영업",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "로지스올(주)",
-   "headhunter": false,
-   "location": "서울 마포구",
-   "station": "홍대입구역",
-   "distance_km": 35.2,
-   "rating": 3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/351498",
-   "title": "[로지스올엔지니어링] 기술영업",
-   "url": "https://career.rememberapp.co.kr/job/posting/342870",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/342870"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "2026-12-24",
-   "due_sort": "2026-12-24",
-   "first_seen": "2026-12-12"
   },
   {
    "key": "엑심베이|글로벌결제제휴운영담당자",
@@ -3582,38 +6223,6 @@
    "due": "2026-12-31",
    "due_sort": "2026-12-31",
    "first_seen": "2026-12-13"
-  },
-  {
-   "key": "아이아이컴바인드|gentlemonsterglobaltechnicalsupportengineer",
-   "tier": "기술지원",
-   "score": 50,
-   "reasons": [
-    "기술지원 직무"
-   ],
-   "company": "㈜아이아이컴바인드",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[GENTLE MONSTER] Global Technical Support Engineer",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455293",
-   "links": {
-    "jobkorea": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455293",
-    "saramin": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706683",
-    "remember": "https://career.rememberapp.co.kr/job/posting/357887"
-   },
-   "sources": [
-    "jobkorea",
-    "saramin",
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "2027-01-28",
-   "due_sort": "2027-01-28",
-   "first_seen": "2026-12-12"
   },
   {
    "key": "에이엔제이솔루션|주에이엔제이솔루션기술지원시스템엔지니어se",
@@ -4390,120 +6999,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "key": "아이넵|아이넵기술지원엔지니어신입",
-   "tier": "기술지원",
-   "score": 50,
-   "reasons": [
-    "기술지원 직무"
-   ],
-   "company": "(주)아이넵",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[아이넵] 기술지원 엔지니어 (신입)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360592",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360592"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "대원씨티에스|서버기술지원엔지니어",
-   "tier": "기술지원",
-   "score": 50,
-   "reasons": [
-    "기술지원 직무"
-   ],
-   "company": "대원씨티에스(주)",
-   "headhunter": false,
-   "location": "서울 영등포구",
-   "station": "여의도역",
-   "distance_km": 31.8,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "서버 기술지원 엔지니어",
-   "url": "https://career.rememberapp.co.kr/job/posting/359004",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359004"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "컬쳐히어로|커머스cx운영담당자",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인"
-   ],
-   "company": "(주)컬쳐히어로",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "커머스 CX 운영 담당자",
-   "url": "https://career.rememberapp.co.kr/job/posting/360093",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360093"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "키다리스튜디오|콘텐츠정산운영담당계약직",
-   "tier": "추천 직군",
-   "score": 50,
-   "reasons": [
-    "인접 직무",
-    "API 서비스 도메인"
-   ],
-   "company": "(주)키다리스튜디오",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "콘텐츠 정산 운영 담당 (계약직)",
-   "url": "https://career.rememberapp.co.kr/job/posting/359932",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359932"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
    "key": "벳칭|고객성공매니저csm주니어미드레벨",
    "tier": "추천 직군",
    "score": 45,
@@ -4560,93 +7055,6 @@
    "due": "2026-12-18",
    "due_sort": "2026-12-18",
    "first_seen": "2026-12-13"
-  },
-  {
-   "key": "에이비일팔공|customersuccessmanagerreselling",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "평점 4"
-   ],
-   "company": "(주)에이비일팔공",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 4,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
-   "title": "Customer Success Manager - Reselling",
-   "url": "https://career.rememberapp.co.kr/job/posting/353730",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/353730"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~7년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "key": "에이비일팔공|customersuccessmanagerairbridge",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "평점 4"
-   ],
-   "company": "(주)에이비일팔공",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 4,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/318620",
-   "title": "Customer Success Manager - Airbridge",
-   "url": "https://career.rememberapp.co.kr/job/posting/350017",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/350017"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~7년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "key": "알티엠|technicalpmpmo",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "평점 3.9"
-   ],
-   "company": "(주)알티엠",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 3.9,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/447943",
-   "title": "Technical PM (PMO)",
-   "url": "https://career.rememberapp.co.kr/job/posting/322105",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/322105"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
   },
   {
    "key": "카카오뱅크|수신상품서비스운영담당자계약직",
@@ -4736,35 +7144,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "key": "비바리퍼블리카|토스뱅크customersuccessmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "평점 3.6"
-   ],
-   "company": "(주)비바리퍼블리카",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": 3.6,
-   "review_count": 541,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/309507",
-   "title": "[토스뱅크] Customer Success Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/359240",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359240"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "알서포트|코스닥상장사제품기술영업onpremise담당자채용",
    "tier": "추천 직군",
    "score": 45,
@@ -4823,64 +7202,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "key": "마키나락스|solutionsarchitecttechnicalpresales",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)마키나락스",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": 2.9,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/369458",
-   "title": "Solutions Architect (Technical Pre-sales)",
-   "url": "https://career.rememberapp.co.kr/job/posting/357182",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/357182"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "마크비전코리아|seniorcustomersuccessmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)마크비전코리아",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": 2.9,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/395220",
-   "title": "Senior Customer Success Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/340463",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/340463"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "메가존클라우드|abspresales및aitransformation컨설턴트채용",
    "tier": "추천 직군",
    "score": 45,
@@ -4937,35 +7258,6 @@
    "due": "2027-01-22",
    "due_sort": "2027-01-22",
    "first_seen": "2026-11-29"
-  },
-  {
-   "key": "씨에스쉐어링|b2b기술영업담당자과장~차장급",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "씨에스쉐어링(주)",
-   "headhunter": false,
-   "location": "서울 강서구",
-   "station": "까치산역",
-   "distance_km": 36.6,
-   "rating": 2.8,
-   "review_count": 132,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/358548",
-   "title": "B2B 기술영업담당자(과장~차장급)",
-   "url": "https://career.rememberapp.co.kr/job/posting/329210",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/329210"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
   },
   {
    "key": "한국전자인증|globalpresalesengineer경력3년이상",
@@ -6486,37 +8778,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "key": "프렌트립|웰니스프로그램기획운영매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "㈜프렌트립 ",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "웰니스 프로그램 기획·운영 매니저",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50275536",
-   "links": {
-    "jobkorea": "https://www.jobkorea.co.kr/Recruit/GI_Read/50275536",
-    "remember": "https://career.rememberapp.co.kr/job/posting/299770"
-   },
-   "sources": [
-    "jobkorea",
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "2026-12-29",
-   "due_sort": "2026-12-29",
-   "first_seen": "2026-11-29"
-  },
-  {
    "key": "비상교육|기획프로젝트pm",
    "tier": "추천 직군",
    "score": 45,
@@ -7880,1079 +10141,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "key": "쿤텍|쿤텍보안솔루션기술영업",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿤텍(주)",
-   "headhunter": false,
-   "location": "경기 성남시 수정구",
-   "station": "모란역",
-   "distance_km": 17.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[쿤텍] 보안 솔루션 기술영업",
-   "url": "https://career.rememberapp.co.kr/job/posting/360463",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360463"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4~30년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "셀키에이아이|aiplatformpm리드팀장~cto트랙",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)셀키에이아이",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "AI Platform PM 리드 (팀장~CTO 트랙)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360387",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360387"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8~20년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "비올메디컬|글로벌k메디컬뷰티품질기술팀qa",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비올메디컬",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[글로벌 K-메디컬뷰티] 품질기술팀 (QA)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360158",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360158"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8년↑",
-   "due": "2026-12-31",
-   "due_sort": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "이모션텍|더모션기술영업",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "이모션텍(주)",
-   "headhunter": false,
-   "location": "서울 금천구",
-   "station": "가산디지털단지역",
-   "distance_km": 30.4,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[더모션] 기술영업",
-   "url": "https://career.rememberapp.co.kr/job/posting/359818",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359818"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~20년",
-   "due": "2026-12-31",
-   "due_sort": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "엠엑스로보틱스|엠엑스로보틱스기술영업물류자동화시스템",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)엠엑스로보틱스",
-   "headhunter": false,
-   "location": "서울 중구",
-   "station": "서울역",
-   "distance_km": 33.3,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[엠엑스로보틱스] 기술 영업(물류 자동화 시스템)",
-   "url": "https://career.rememberapp.co.kr/job/posting/358916",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/358916"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6~13년",
-   "due": "2027-01-03",
-   "due_sort": "2027-01-03",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "미누스토리|화장품제조odmb2b기술영업서초양재근무",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)미누스토리",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "화장품 제조 ODM B2B 기술 영업 / 서초 양재 근무",
-   "url": "https://career.rememberapp.co.kr/job/posting/358354",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/358354"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "2026-12-31",
-   "due_sort": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "엘리스|엘리스클라우드테크니컬프로그램매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)엘리스",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[엘리스] 클라우드 테크니컬 프로그램 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/297200",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/297200"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "엔닷라이트|b2btechnicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)엔닷라이트",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "B2B Technical Project Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/360214",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360214"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "인핸스|technicalprogrammanageragentos",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)인핸스",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Program Manager (AgentOS)",
-   "url": "https://career.rememberapp.co.kr/job/posting/359980",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359980"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "툴리스러쎌코터스코리아|품질팀대리~과장급qa&technicalservice",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "툴리스러쎌코터스코리아(주)",
-   "headhunter": false,
-   "location": "경기 안산시 단원구",
-   "station": "중앙역",
-   "distance_km": 25.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "품질팀 대리~과장급 (QA & Technical Service)",
-   "url": "https://career.rememberapp.co.kr/job/posting/328634",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/328634"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "2026-12-28",
-   "due_sort": "2026-12-28",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "베슬에이아이코리아|technicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)베슬에이아이코리아",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Project Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/357568",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/357568"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "뤼튼테크놀로지스|erptechnicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)뤼튼테크놀로지스",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "ERP Technical Project Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/356603",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/356603"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "스트라드비젼|technicalprojectmanagere2e",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)스트라드비젼",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Project Manager (E2E)",
-   "url": "https://career.rememberapp.co.kr/job/posting/317830",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/317830"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "크라우드웍스|제조aitpmtechnicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)크라우드웍스",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[제조AI] TPM (Technical Project Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/352341",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/352341"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "크라우드웍스|tpmtechnicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)크라우드웍스",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "TPM (Technical Project Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/351918",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/351918"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "원프레딕트|tpmtechnicalprogramproductmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)원프레딕트",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "TPM(Technical Program/Product Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/293531",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/293531"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "베슬에이아이코리아|technicalprogrammanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)베슬에이아이코리아",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Program Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/332344",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/332344"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "스트라드비젼|technicalprojectmanager",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)스트라드비젼",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Project Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/300605",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/300605"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "두산디지털이노베이션|보안솔루션엔지니어",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)두산 디지털이노베이션",
-   "headhunter": false,
-   "location": "서울 중구",
-   "station": "서울역",
-   "distance_km": 33.3,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "보안솔루션 엔지니어",
-   "url": "https://career.rememberapp.co.kr/job/posting/360750",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360750"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "2026-12-27",
-   "due_sort": "2026-12-27",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "퓨처메인|퓨처메인솔루션pm",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "퓨처메인(주)",
-   "headhunter": false,
-   "location": "경기 수원시 영통구",
-   "station": "수원역",
-   "distance_km": 9.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "퓨처메인 솔루션 PM",
-   "url": "https://career.rememberapp.co.kr/job/posting/354276",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/354276"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "2026-12-25",
-   "due_sort": "2026-12-25",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "쿤텍|쿤텍보안솔루션엔지니어crowdstrikezscaler",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "쿤텍(주)",
-   "headhunter": false,
-   "location": "경기 성남시 수정구",
-   "station": "모란역",
-   "distance_km": 17.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[쿤텍] 보안 솔루션 엔지니어(CrowdStrike / Zscaler)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360457",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360457"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "어니스트에이아이|어니스트ai솔루션엔지니어팀lead",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)어니스트에이아이",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[어니스트AI] 솔루션 엔지니어팀 Lead",
-   "url": "https://career.rememberapp.co.kr/job/posting/292128",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/292128"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~13년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "카디오엑스|productqaengineer",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "카디오엑스(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Product QA Engineer",
-   "url": "https://career.rememberapp.co.kr/job/posting/359688",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359688"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "동우화인켐|동우화인켐시스템운영",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "동우화인켐(주)",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[동우화인켐] 시스템 운영",
-   "url": "https://career.rememberapp.co.kr/job/posting/360514",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360514"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "2026-12-21",
-   "due_sort": "2026-12-21",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에이버튼|사업팀글로벌게임사업서비스운영매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)에이버튼",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[사업팀] 글로벌 게임 사업·서비스 운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/360482",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360482"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에스씨케이컴퍼니|aiservicebuilder&pmgenaillm",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)에스씨케이컴퍼니",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "AI Service Builder & PM (GenAI / LLM)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360349",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360349"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6~12년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "팔로우미코스메틱|로지킴재무인사운영매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "팔로우미코스메틱(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[로지킴] 재무·인사운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/360565",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360565"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "비나우|경력시니어총무it운영매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비나우",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[경력] 시니어 총무·IT 운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/360388",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360388"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "인라이플|cx운영담당",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)인라이플",
-   "headhunter": false,
-   "location": "서울 구로구",
-   "station": "구로디지털단지역",
-   "distance_km": 29.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "CX/운영담당",
-   "url": "https://career.rememberapp.co.kr/job/posting/360334",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360334"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "비티소프트|서비스기획경력",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비티소프트",
-   "headhunter": false,
-   "location": "서울 구로구",
-   "station": "구로디지털단지역",
-   "distance_km": 29.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "서비스 기획(경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360320",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360320"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "2027-01-07",
-   "due_sort": "2027-01-07",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "팔로우미코스메틱|로지킴채용인사운영매니저",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "팔로우미코스메틱(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[로지킴] 채용·인사운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/359794",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359794"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "삼양식품|삼양라운드스퀘어고객성공매니저csm",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "삼양식품(주)",
-   "headhunter": false,
-   "location": "서울 중구",
-   "station": "서울역",
-   "distance_km": 33.3,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[삼양라운드스퀘어] 고객 성공 매니저(CSM)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360235",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360235"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "리에종드로렌|리에종드로렌고객지원팀장",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)리에종드로렌",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[리에종 드 로렌] 고객지원팀장",
-   "url": "https://career.rememberapp.co.kr/job/posting/357945",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/357945"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "7~15년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "비스텔리젼스|비스텔리젼스customersuccesspartner기술영업",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비스텔리젼스",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[비스텔리젼스] Customer Success Partner (기술영업)",
-   "url": "https://career.rememberapp.co.kr/job/posting/354211",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/354211"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "key": "비에스한양|주bs한양고객지원팀하자소송담당",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비에스한양",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "(주)BS한양 고객지원팀(하자소송 담당)",
-   "url": "https://career.rememberapp.co.kr/job/posting/353376",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/353376"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "6~16년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "key": "비브라토|csm고객성공매니저경력",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "(주)비브라토",
-   "headhunter": false,
-   "location": "서울 서대문구",
-   "station": "신촌역",
-   "distance_km": 34.6,
-   "rating": null,
-   "review_count": 0,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/523870",
-   "title": "CSM(고객 성공 매니저) 경력",
-   "url": "https://career.rememberapp.co.kr/job/posting/348618",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348618"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "key": "cj올리브네트웍스|고객성공매니저csm",
-   "tier": "추천 직군",
-   "score": 45,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음"
-   ],
-   "company": "CJ올리브네트웍스(주)",
-   "headhunter": false,
-   "location": "서울 용산구",
-   "station": "용산역",
-   "distance_km": 31.0,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "고객성공매니저(CSM)",
-   "url": "https://career.rememberapp.co.kr/job/posting/304607",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/304607"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4~12년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "이오스페이먼츠|안양가맹점영업지원pgvan담당자채용",
    "tier": "추천 직군",
    "score": 40,
@@ -9013,122 +10201,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "key": "마티니아이오|고객성공매니저customersuccessmanager",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)마티니아이오",
-   "headhunter": false,
-   "location": "서울 서초구",
-   "station": "교대역",
-   "distance_km": 25.6,
-   "rating": 3.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/422455",
-   "title": "고객성공매니저 (Customer Success Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/358881",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/358881"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "key": "쿠팡|쿠팡로켓그로스테크니컬pm계약직전환가능",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 광진구",
-   "station": "건대입구역",
-   "distance_km": 29.6,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 로켓그로스 테크니컬 PM (계약직/전환 가능)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55683607",
-   "links": {
-    "saramin": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55683607",
-    "remember": "https://career.rememberapp.co.kr/job/posting/357391"
-   },
-   "sources": [
-    "saramin",
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "2026-12-27",
-   "due_sort": "2026-12-27",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡카탈로그운영이슈관리및프로세스개선pm",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 광진구",
-   "station": "건대입구역",
-   "distance_km": 29.6,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 카탈로그 운영 이슈 관리 및 프로세스 개선 PM",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808860",
-   "links": {
-    "saramin": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808860",
-    "remember": "https://career.rememberapp.co.kr/job/posting/360496"
-   },
-   "sources": [
-    "saramin",
-    "remember"
-   ],
-   "experience": "3~8년",
-   "due": "2027-01-09",
-   "due_sort": "2027-01-09",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "쿠팡|쿠팡고객경험개선pm주니어",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 고객경험 개선 PM (주니어)",
-   "url": "https://career.rememberapp.co.kr/job/posting/311707",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/311707"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "1~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "씨앤디팩토리|서비스기획운영담당자경력24년채용",
    "tier": "추천 직군",
    "score": 35,
@@ -9157,36 +10229,6 @@
    "due": "2026-12-26",
    "due_sort": "2026-12-26",
    "first_seen": "2026-12-12"
-  },
-  {
-   "key": "바이다|기술영업technicalsales",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음",
-    "평점 낮음 2.4"
-   ],
-   "company": "(주)바이다",
-   "headhunter": false,
-   "location": "서울 중구",
-   "station": "서울역",
-   "distance_km": 33.3,
-   "rating": 2.4,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/393193",
-   "title": "기술영업 (Technical Sales)",
-   "url": "https://career.rememberapp.co.kr/job/posting/336557",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/336557"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4~10년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
   },
   {
    "key": "씨메스로보틱스|swpm",
@@ -9221,36 +10263,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "key": "프로메디우스|프로메디우스cxcustomerexperiencemanager",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음",
-    "평점 낮음 2.3"
-   ],
-   "company": "프로메디우스(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 2.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/393516",
-   "title": "[프로메디우스] CX(Customer Experience) Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/336371",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/336371"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "이지서티|이지서티솔루션엔지니어채용",
    "tier": "추천 직군",
    "score": 35,
@@ -9276,36 +10288,6 @@
     "jobkorea"
    ],
    "experience": "3년↑",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "key": "크리에이티브멋|기술영업technicalsales",
-   "tier": "추천 직군",
-   "score": 35,
-   "reasons": [
-    "인접 직무",
-    "경력 조건 맞음",
-    "평점 낮음 1.8"
-   ],
-   "company": "(주)크리에이티브멋",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": 1.8,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/418250",
-   "title": "기술 영업(Technical Sales)",
-   "url": "https://career.rememberapp.co.kr/job/posting/306387",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/306387"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "8~10년",
    "due": "상시채용",
    "due_sort": "9999-99-99",
    "first_seen": "2026-09-26"
@@ -11835,538 +12817,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "key": "클로봇|사족보행로봇기술영업담당자",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)클로봇",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "사족보행로봇 기술 영업 담당자",
-   "url": "https://career.rememberapp.co.kr/job/posting/360631",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360631"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "4~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "퓨처메인|퓨처메인기술영업담당자경력",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "퓨처메인(주)",
-   "headhunter": false,
-   "location": "경기 수원시 영통구",
-   "station": "수원역",
-   "distance_km": 9.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "퓨처메인 기술영업 담당자(경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/358753",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/358753"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~7년",
-   "due": "2026-12-25",
-   "due_sort": "2026-12-25",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "엠서클|웰다서비스운영지원담당자",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)엠서클",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[웰다] 서비스 운영 지원 담당자",
-   "url": "https://career.rememberapp.co.kr/job/posting/359290",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359290"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "1~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "이니노스|안전보건솔루션b2b기술영업및pm경력직",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)이니노스",
-   "headhunter": false,
-   "location": "서울 영등포구",
-   "station": "여의도역",
-   "distance_km": 31.8,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "안전보건 솔루션 B2B 기술영업 및 PM 경력직",
-   "url": "https://career.rememberapp.co.kr/job/posting/359269",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359269"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "서북|서북포토이즘tpmtechnicalprogrammanager",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)서북",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[서북/포토이즘] TPM (Technical Program Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/348695",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348695"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~7년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿼시|cs매니저customersupportmanager",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "쿼시(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": 0,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/398496",
-   "title": "CS 매니저 (Customer Support Manager)",
-   "url": "https://career.rememberapp.co.kr/job/posting/347869",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/347869"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "key": "노타|technicaloperationsqaengineer",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)노타",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[Technical Operations] QA Engineer",
-   "url": "https://career.rememberapp.co.kr/job/posting/344059",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/344059"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "10~20년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-05"
-  },
-  {
-   "key": "무신사|technicalprogrammanager",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)무신사",
-   "headhunter": false,
-   "location": "서울",
-   "station": null,
-   "distance_km": null,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Technical Program Manager",
-   "url": "https://career.rememberapp.co.kr/job/posting/274971",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/274971"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "스펙터|qaengineer—aiproductquality3년~8년",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)스펙터",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "QA Engineer — AI Product Quality (3년~8년)",
-   "url": "https://career.rememberapp.co.kr/job/posting/360278",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360278"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~8년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "비즈테크아이|web기반솔루션운영및pmpl경력",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)비즈테크아이",
-   "headhunter": false,
-   "location": "서울 마포구",
-   "station": "홍대입구역",
-   "distance_km": 35.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "Web 기반 솔루션 운영 및 PM/PL (경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/359711",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359711"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "10~15년",
-   "due": "2026-12-31",
-   "due_sort": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에이에스엠엘코리아|asmlcsmaterialqualityengineer",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "에이에스엠엘코리아(주)",
-   "headhunter": false,
-   "location": "경기 이천시",
-   "station": "이천역",
-   "distance_km": 28.8,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[ASML] CS Material Quality Engineer",
-   "url": "https://career.rememberapp.co.kr/job/posting/359509",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359509"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "1~5년",
-   "due": "2026-12-18",
-   "due_sort": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "gc메디아이|의약품도매상제휴b2b영업담당자",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)GC메디아이",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "의약품 도매상 제휴 B2B 영업 담당자",
-   "url": "https://career.rememberapp.co.kr/job/posting/360040",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360040"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~8년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에어빌리티|coo직속전략운영매니저",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "에어빌리티(주)",
-   "headhunter": false,
-   "location": "경기 용인시 기흥구",
-   "station": "기흥역",
-   "distance_km": 0.9,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "COO 직속 전략·운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/360764",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/360764"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "네비웍스|네비웍스글로벌마케팅서비스기획",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)네비웍스",
-   "headhunter": false,
-   "location": "경기 안양시 동안구",
-   "station": "안양역",
-   "distance_km": 18.8,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "[네비웍스] 글로벌 마케팅/서비스 기획",
-   "url": "https://career.rememberapp.co.kr/job/posting/352756",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/352756"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "3~7년",
-   "due": "2027-02-08",
-   "due_sort": "2027-02-08",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "파인더갭|취약점운영프로그램pm10년이상",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "파인더갭(주)",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "취약점 운영 프로그램 PM(10년이상)",
-   "url": "https://career.rememberapp.co.kr/job/posting/358805",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/358805"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "10년↑",
-   "due": "2026-12-25",
-   "due_sort": "2026-12-25",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "코스알엑스|cxcustomerexperience담당경력",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)코스알엑스",
-   "headhunter": false,
-   "location": "서울 강남구",
-   "station": "강남역",
-   "distance_km": 25.7,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "CX (Customer Experience) 담당 (경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/359614",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/359614"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "1~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "key": "에이블리코퍼레이션|cx가디언고객상담직군",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)에이블리코퍼레이션",
-   "headhunter": false,
-   "location": "서울 성동구",
-   "station": "성수역",
-   "distance_km": 30.2,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "CX 가디언 (고객상담직군)",
-   "url": "https://career.rememberapp.co.kr/job/posting/356938",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/356938"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "1~7년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "key": "카카오스타일|유저고객센터운영매니저",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)카카오스타일",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": null,
-   "jobplanet_url": null,
-   "title": "유저 고객센터 운영 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/349972",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/349972"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "5~8년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "key": "쿼터풀|쿼터풀고객지원경험매니저",
-   "tier": "추천 직군",
-   "score": 30,
-   "reasons": [
-    "인접 직무"
-   ],
-   "company": "(주)쿼터풀",
-   "headhunter": false,
-   "location": "경기 성남시 분당구",
-   "station": "정자역",
-   "distance_km": 10.1,
-   "rating": null,
-   "review_count": 0,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/546008",
-   "title": "[쿼터풀] 고객 지원·경험 매니저",
-   "url": "https://career.rememberapp.co.kr/job/posting/330862",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/330862"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
-  },
-  {
    "key": "클로닉스|신입기술지원엔지니어필드엔지니어채용",
    "tier": "기술지원",
    "score": 20,
@@ -12453,122 +12903,6 @@
    "due": "2027-01-09",
    "due_sort": "2027-01-09",
    "first_seen": "2026-12-12"
-  },
-  {
-   "key": "바텍|바텍서비스기획리더급",
-   "tier": "추천 직군",
-   "score": 20,
-   "reasons": [
-    "인접 직무",
-    "평점 낮음 2.3"
-   ],
-   "company": "(주)바텍",
-   "headhunter": false,
-   "location": "경기 화성시",
-   "station": "병점역",
-   "distance_km": 26.1,
-   "rating": 2.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/76137",
-   "title": "[바텍] 서비스 기획(리더급)",
-   "url": "https://career.rememberapp.co.kr/job/posting/348004",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348004"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "12~20년",
-   "due": "2026-12-18",
-   "due_sort": "2026-12-18",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "key": "가제트코리아|고객지원팀고객경험담당매니저2년↑",
-   "tier": "추천 직군",
-   "score": 20,
-   "reasons": [
-    "인접 직무",
-    "평점 낮음 2.3"
-   ],
-   "company": "가제트코리아(주)",
-   "headhunter": false,
-   "location": "서울 강서구",
-   "station": "까치산역",
-   "distance_km": 36.6,
-   "rating": 2.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/396249",
-   "title": "[고객지원팀]고객 경험 담당 매니저(2년↑)",
-   "url": "https://career.rememberapp.co.kr/job/posting/348406",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348406"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "2~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "key": "가제트코리아|고객지원팀주간담당매니저신입경력",
-   "tier": "추천 직군",
-   "score": 20,
-   "reasons": [
-    "인접 직무",
-    "평점 낮음 2.3"
-   ],
-   "company": "가제트코리아(주)",
-   "headhunter": false,
-   "location": "서울 강서구",
-   "station": "까치산역",
-   "distance_km": 36.6,
-   "rating": 2.3,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/396249",
-   "title": "[고객지원팀] 주간 담당 매니저(신입.경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/348405",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/348405"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "2~5년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "key": "포페런츠|cscx고객경험매니저신입경력",
-   "tier": "추천 직군",
-   "score": 20,
-   "reasons": [
-    "인접 직무",
-    "평점 낮음 2.2"
-   ],
-   "company": "(주)포페런츠",
-   "headhunter": false,
-   "location": "서울 영등포구",
-   "station": "여의도역",
-   "distance_km": 31.8,
-   "rating": 2.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/482659",
-   "title": "CS/CX 고객경험 매니저 (신입·경력)",
-   "url": "https://career.rememberapp.co.kr/job/posting/302945",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/302945"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "경력무관",
-   "due": "2026-12-31",
-   "due_sort": "2026-12-31",
-   "first_seen": "2026-09-26"
   },
   {
    "key": "채비|선불사업팀서비스운영담당자모집",
@@ -12686,35 +13020,6 @@
    "due": "2027-01-10",
    "due_sort": "2027-01-10",
    "first_seen": "2026-11-29"
-  },
-  {
-   "key": "쿠팡|쿠팡고객경험개선pm경력2년이상주니어",
-   "tier": "추천 직군",
-   "score": 15,
-   "reasons": [
-    "인접 직무",
-    "주니어 대상"
-   ],
-   "company": "쿠팡(주)",
-   "headhunter": false,
-   "location": "서울 송파구",
-   "station": "잠실역",
-   "distance_km": 26.4,
-   "rating": 3.2,
-   "review_count": null,
-   "jobplanet_url": "https://www.jobplanet.co.kr/companies/87444",
-   "title": "[쿠팡] 고객경험 개선 PM (경력2년이상/주니어)",
-   "url": "https://career.rememberapp.co.kr/job/posting/313080",
-   "links": {
-    "remember": "https://career.rememberapp.co.kr/job/posting/313080"
-   },
-   "sources": [
-    "remember"
-   ],
-   "experience": "2~4년",
-   "due": "상시채용",
-   "due_sort": "9999-99-99",
-   "first_seen": "2026-09-26"
   },
   {
    "key": "월급쟁이부자들|월급쟁이부자들cxmanager5년미만",
